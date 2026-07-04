@@ -178,7 +178,7 @@ export const useConfiguratorStore = create((set, get) => ({
       tapa: estadoActual.tapa,
       colorFondo: estadoActual.colorFondo,
       anillado: estadoActual.anillado,
-      incluyeQR: estadoActual.incluyeQR,
+      incluyeqr: estadoActual.incluyeQR,
       titulo: estadoActual.titulo,
       subtitulo: estadoActual.subtitulo,
       nombreEstudiante: estadoActual.nombreEstudiante,
